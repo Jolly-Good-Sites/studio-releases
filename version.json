@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "latestVersion": "0.0.3",
+  "minimumVersion": "0.0.3",
+  "releaseDate": "2026-12-11",
+  "downloadPage": "https://jollygoodsites.com/studio/",
+  "downloads": {
+    "mac-arm64": {
+      "url": "https://github.com/Jolly-Good-Sites/studio-releases/releases/download/v0.0.3/Jolly-Good-Studio-mac-arm64.dmg",
+      "bytes": 326246425,
+      "sha256": "8025f6dc5afd2b6da2d9113f2da637ce9d14fa05bc9b57d5fbb1d92797e0e175",
+      "minimumOS": "13.0"
+    }
+  },
+  "whatsNew": [
+    "First release for pilot customers: sign in with an emailed code, ask for a change in plain words, see it in the preview, run the checks, publish it, and undo anything from History.",
+    "Help > Studio Help opens this page."
+  ]
+}
