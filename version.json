@@ -1,19 +1,21 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.0.3",
+  "latestVersion": "0.0.4",
   "minimumVersion": "0.0.3",
-  "releaseDate": "2026-12-11",
+  "releaseDate": "2026-12-12",
   "downloadPage": "https://jollygoodsites.com/studio/",
   "downloads": {
     "mac-arm64": {
-      "url": "https://github.com/Jolly-Good-Sites/studio-releases/releases/download/v0.0.3/Jolly-Good-Studio-mac-arm64.dmg",
-      "bytes": 326246425,
-      "sha256": "8025f6dc5afd2b6da2d9113f2da637ce9d14fa05bc9b57d5fbb1d92797e0e175",
+      "url": "https://github.com/Jolly-Good-Sites/studio-releases/releases/download/v0.0.4/Jolly-Good-Studio-mac-arm64.dmg",
+      "bytes": 377673019,
+      "sha256": "a19c8484570eb672ff85f70a009ae805d5e5fd24e0043b4a84a8986fbbf5b66d",
       "minimumOS": "13.0"
     }
   },
   "whatsNew": [
-    "First release for pilot customers: sign in with an emailed code, ask for a change in plain words, see it in the preview, run the checks, publish it, and undo anything from History.",
-    "Help > Studio Help opens this page."
+    "Ask Jolly Good Sites: a new button at the top of Studio sends us a short message about your website.",
+    "Websites that use a sitemap or their own fonts now open and publish.",
+    "An \"AI could not be reached\" message from an earlier session no longer looks current, and Studio tells you when the connection is back.",
+    "Clearer wording for the monthly limit, the checks, start-up problems and website problems."
   ]
 }
