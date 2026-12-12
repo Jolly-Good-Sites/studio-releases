@@ -1,22 +1,20 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.0.5",
+  "latestVersion": "0.0.6",
   "minimumVersion": "0.0.3",
   "releaseDate": "2026-12-12",
   "downloadPage": "https://jollygoodsites.com/studio/",
   "downloads": {
     "mac-arm64": {
-      "url": "https://github.com/Jolly-Good-Sites/studio-releases/releases/download/v0.0.5/Jolly-Good-Studio-mac-arm64.dmg",
-      "bytes": 377673108,
-      "sha256": "67cfa8aeb86a162a0ca3f3e8daea716f33c0815d3f753e31c36cdda384a6d9be",
+      "url": "https://github.com/Jolly-Good-Sites/studio-releases/releases/download/v0.0.6/Jolly-Good-Studio-mac-arm64.dmg",
+      "bytes": 377691954,
+      "sha256": "061b1dfe70e514d894d857827a15942c18b08e800857f630f39b3797c550b04e",
       "minimumOS": "13.0"
     }
   },
   "whatsNew": [
-    "Ask Jolly Good Sites: the form now opens in front of your website preview.",
-    "Ask Jolly Good Sites: a new button at the top of Studio sends us a short message about your website.",
-    "Websites that use a sitemap or their own fonts now open and publish.",
-    "An \"AI could not be reached\" message from an earlier session no longer looks current, and Studio tells you when the connection is back.",
-    "Clearer wording for the monthly limit, the checks, start-up problems and website problems."
+    "Studio keeps your website up to date while it's open, and tells you when Jolly Good Sites has changed it.",
+    "If you and Jolly Good Sites changed different parts of the website, Studio combines both automatically.",
+    "If your website changes somewhere else while you publish, Studio gets the latest version and tries again by itself."
   ]
 }
