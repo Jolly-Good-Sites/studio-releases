@@ -1,18 +1,19 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.0.4",
+  "latestVersion": "0.0.5",
   "minimumVersion": "0.0.3",
   "releaseDate": "2026-12-12",
   "downloadPage": "https://jollygoodsites.com/studio/",
   "downloads": {
     "mac-arm64": {
-      "url": "https://github.com/Jolly-Good-Sites/studio-releases/releases/download/v0.0.4/Jolly-Good-Studio-mac-arm64.dmg",
-      "bytes": 377673019,
-      "sha256": "a19c8484570eb672ff85f70a009ae805d5e5fd24e0043b4a84a8986fbbf5b66d",
+      "url": "https://github.com/Jolly-Good-Sites/studio-releases/releases/download/v0.0.5/Jolly-Good-Studio-mac-arm64.dmg",
+      "bytes": 377673108,
+      "sha256": "67cfa8aeb86a162a0ca3f3e8daea716f33c0815d3f753e31c36cdda384a6d9be",
       "minimumOS": "13.0"
     }
   },
   "whatsNew": [
+    "Ask Jolly Good Sites: the form now opens in front of your website preview.",
     "Ask Jolly Good Sites: a new button at the top of Studio sends us a short message about your website.",
     "Websites that use a sitemap or their own fonts now open and publish.",
     "An \"AI could not be reached\" message from an earlier session no longer looks current, and Studio tells you when the connection is back.",
