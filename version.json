@@ -1,20 +1,19 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.0.6",
+  "latestVersion": "0.0.7",
   "minimumVersion": "0.0.3",
-  "releaseDate": "2026-12-12",
+  "releaseDate": "2026-12-13",
   "downloadPage": "https://jollygoodsites.com/studio/",
   "downloads": {
     "mac-arm64": {
-      "url": "https://github.com/Jolly-Good-Sites/studio-releases/releases/download/v0.0.6/Jolly-Good-Studio-mac-arm64.dmg",
-      "bytes": 377691954,
-      "sha256": "061b1dfe70e514d894d857827a15942c18b08e800857f630f39b3797c550b04e",
+      "url": "https://github.com/Jolly-Good-Sites/studio-releases/releases/download/v0.0.7/Jolly-Good-Studio-mac-arm64.dmg",
+      "bytes": 377709508,
+      "sha256": "bd203e78166e8b35f7e35cf041ec59d58a1d85565fdd59f35a8a6a525bf79964",
       "minimumOS": "13.0"
     }
   },
   "whatsNew": [
-    "Studio keeps your website up to date while it's open, and tells you when Jolly Good Sites has changed it.",
-    "If you and Jolly Good Sites changed different parts of the website, Studio combines both automatically.",
-    "If your website changes somewhere else while you publish, Studio gets the latest version and tries again by itself."
+    "Studio now tells you when a newer version is out, with a Download button.",
+    "\"Jolly Good Sites updated your website\" stays at the top of the window until you close it."
   ]
 }
