@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.0.8",
+  "latestVersion": "0.0.9",
   "minimumVersion": "0.0.3",
   "releaseDate": "2026-12-14",
   "downloadPage": "https://jollygoodsites.com/studio/",
   "downloads": {
     "mac-arm64": {
-      "url": "https://github.com/Jolly-Good-Sites/studio-releases/releases/download/v0.0.8/Jolly-Good-Studio-mac-arm64.dmg",
-      "bytes": 377699052,
-      "sha256": "8d5dde819d1ddb6734fe4ecb588439e9073749ffa7ff17a10184710e62554f2b",
+      "url": "https://github.com/Jolly-Good-Sites/studio-releases/releases/download/v0.0.9/Jolly-Good-Studio-mac-arm64.dmg",
+      "bytes": 377698314,
+      "sha256": "34e8be237a4867d9aaf1ae3e3e65a594685a3850c3bbe1a2d7cde3d7dc8ff4f2",
       "minimumOS": "13.0"
     }
   },
   "whatsNew": [
-    "When you and Jolly Good Sites change the same part of your website, Studio says who changed it and which part, and how to keep your own wording.",
-    "Publish, the backup status and History use the same clear wording."
+    "When you and Jolly Good Sites change the same part of your website, Studio shows both versions side by side and can make your change again on top.",
+    "Links that leave your website show a small bar instead of stopping everything."
   ]
 }
