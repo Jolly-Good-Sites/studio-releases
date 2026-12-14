@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.0.7",
+  "latestVersion": "0.0.8",
   "minimumVersion": "0.0.3",
-  "releaseDate": "2026-12-13",
+  "releaseDate": "2026-12-14",
   "downloadPage": "https://jollygoodsites.com/studio/",
   "downloads": {
     "mac-arm64": {
-      "url": "https://github.com/Jolly-Good-Sites/studio-releases/releases/download/v0.0.7/Jolly-Good-Studio-mac-arm64.dmg",
-      "bytes": 377709508,
-      "sha256": "bd203e78166e8b35f7e35cf041ec59d58a1d85565fdd59f35a8a6a525bf79964",
+      "url": "https://github.com/Jolly-Good-Sites/studio-releases/releases/download/v0.0.8/Jolly-Good-Studio-mac-arm64.dmg",
+      "bytes": 377699052,
+      "sha256": "8d5dde819d1ddb6734fe4ecb588439e9073749ffa7ff17a10184710e62554f2b",
       "minimumOS": "13.0"
     }
   },
   "whatsNew": [
-    "Studio now tells you when a newer version is out, with a Download button.",
-    "\"Jolly Good Sites updated your website\" stays at the top of the window until you close it."
+    "When you and Jolly Good Sites change the same part of your website, Studio says who changed it and which part, and how to keep your own wording.",
+    "Publish, the backup status and History use the same clear wording."
   ]
 }
